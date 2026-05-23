@@ -1,0 +1,22 @@
+{
+  "name": "veterinaryclinic-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sistema Administrativo de Clinica Veterinaria",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Jesus Albeiro Zuluaga Duque",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
